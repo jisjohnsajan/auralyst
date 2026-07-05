@@ -6,6 +6,8 @@ A modern, minimalist Spotify analytics dashboard built with the latest web techn
 
 ---
 
+## Deployed At: https://auralyst-two.vercel.app/
+
 ## Features
 
 - **Spotify OAuth (PKCE):** Secure login without exposing client secrets to the browser.
